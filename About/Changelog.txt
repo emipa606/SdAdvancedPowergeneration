@@ -1,5 +1,9 @@
 # Changelog for SdAdvancedPowergeneration
 
+1.7.1 - Translation update
+Used DeepL to update translations for SpanishLatin
+
+
 1.7.0 - Mod updated for 1.7 and passed autotests
 Used DeepL to update translations for German, ChineseSimplified, French, Japanese, Russian, Spanish, SpanishLatin
 
